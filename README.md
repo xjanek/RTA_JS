@@ -1,1 +1,1 @@
-# RTA_JS
+Analiza danych w czasie rzeczywistym
